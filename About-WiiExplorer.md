@@ -1,0 +1,4 @@
+## What is WiiExplorer
+WiiExplorer is a Revolution Archive manager for computers to create, edit, or view RARC archives. Do note that these RARC archives are NOT part of Nintendo's NintendoWare series and are instead part of Nintendo's J3D System. In other words, WIIEXPLORER CANNOT OPEN U8 ARCHIVES such as those .szs files found in Mario Kart Wii.
+## A Brief History
+WiiExplorer was made in December of 2019 as a response to the lack of a good archive editor for the Super Mario Galaxy modding community. It had it's first public release on July 22nd of 2020, and it was V1.2.0.0 because up until then it was used privately by me, mostly because it wasn't in a releasable state. Fast forward to today, and WiiExplorer has been claimed as the best RARC Editor in the world, ideal for modders of several communities.<br/>Okay, History Lesson's over, let's get started.
